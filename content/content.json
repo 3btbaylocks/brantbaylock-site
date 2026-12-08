@@ -350,5 +350,50 @@
     "externalUrl": "https://www.linkedin.com/posts/brantbaylock_seniorhousing-investing-demographictrends-activity-7335628829006184449-tLPK",
     "ctaLabel": "Read the observation",
     "sortOrder": 124
+  },
+  {
+    "contentId": "ARTICLE-STEP-BACK-WITHOUT-LOSING-CONTROL",
+    "contentType": "Article",
+    "status": "Published",
+    "featured": "Yes",
+    "currentEdition": "No",
+    "title": "Can You Step Back From Your Community Without Losing Control?",
+    "slug": "step-back-from-community-without-losing-control",
+    "category": "Owner Decisions",
+    "eyebrow": "Owner Oversight & Delegation",
+    "summary": "Stepping back does not have to mean giving up oversight. A question for owners about the decisions, information, and accountability needed for a community to operate without their constant involvement.",
+    "externalUrl": "https://www.linkedin.com/pulse/can-you-step-back-from-your-community-without-losing-control-baylock-vxmme/",
+    "ctaLabel": "Read the article",
+    "sortOrder": 88
+  },
+  {
+    "contentId": "ARTICLE-OWNER-SUDDENLY-CANNOT-RUN-COMMUNITY",
+    "contentType": "Article",
+    "status": "Published",
+    "featured": "Yes",
+    "currentEdition": "No",
+    "title": "What Happens to Your Community if You Suddenly Can't Run It?",
+    "slug": "if-owner-suddenly-cannot-run-community",
+    "category": "Owner Decisions",
+    "eyebrow": "Emergency Leadership Continuity",
+    "summary": "What would happen if an owner unexpectedly became unavailable? The article examines the continuity question that every community needs to consider before an interruption occurs.",
+    "externalUrl": "https://www.linkedin.com/pulse/what-happens-your-community-you-suddenly-cant-run-brant-baylock-itrje/",
+    "ctaLabel": "Read the article",
+    "sortOrder": 87
+  },
+  {
+    "contentId": "ARTICLE-CHILDREN-TAKE-OVER-OR-INHERIT",
+    "contentType": "Article",
+    "status": "Published",
+    "featured": "Yes",
+    "currentEdition": "No",
+    "title": "Can Your Children Take Over the Community or Just Inherit It?",
+    "slug": "children-take-over-or-inherit-community",
+    "category": "Owner Decisions",
+    "eyebrow": "Family Succession & Readiness",
+    "summary": "Inheriting a community and being ready to operate one are different questions. A prompt for owners to think about family succession, leadership capability, and whether the next generation wants the responsibility.",
+    "externalUrl": "https://www.linkedin.com/pulse/can-your-children-take-over-community-just-inherit-brant-baylock-zvb0e/",
+    "ctaLabel": "Read the article",
+    "sortOrder": 86
   }
 ]
